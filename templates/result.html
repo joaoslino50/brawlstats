@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Top 3 Brawlers</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='css/result.css') }}">
+    </head>
+    <body>
+        <div class="container">
+            <header class="header">
+                <h1>Your Top 3 Brawlers</h1>
+            </header>
+            <div class="content">
+                <div class="podium" role="list">
+                    {% for name, points in user_top3 %}
+                    <div class="podium-step podium-{{ loop.index }}" role="listitem">
+                        <div class="rank-badge">{{ loop.index }}</div>
+                        <div class="podium-card">
+                            <div class="podium-name">{{ name }}</div>
+                            <div class="podium-points">{{ points }} points</div>
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+                <div class="actions">
+                    <a class="btn btn-secondary" href="/">Try again</a>
+                </div>
+            </div>
+        </div>
+    </body>
+    </html>

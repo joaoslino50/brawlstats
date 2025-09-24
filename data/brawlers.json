@@ -1,0 +1,157 @@
+{
+  "Shelly": {
+    "playstyle": "Aggressive",
+    "difficulty": "Easy",
+    "best_modes": ["Showdown", "Bounty", "Heist"]
+  },
+  "Nita": {
+    "playstyle": "Balanced",
+    "difficulty": "Easy",
+    "best_modes": ["Gem Grab", "Showdown", "Bounty"]
+  },
+  "Colt": {
+    "playstyle": "Marksman",
+    "difficulty": "Medium",
+    "best_modes": ["Bounty", "Heist", "Knockout"]
+  },
+  "Bull": {
+    "playstyle": "Tank",
+    "difficulty": "Medium",
+    "best_modes": ["Gem Grab", "Brawl Ball", "Heist"]
+  },
+  "Jessie": {
+    "playstyle": "Support",
+    "difficulty": "Medium",
+    "best_modes": ["Heist", "Gem Grab", "Hot Zone"]
+  },
+  "Brock": {
+    "playstyle": "Marksman",
+    "difficulty": "Hard",
+    "best_modes": ["Bounty", "Heist", "Knockout"]
+  },
+  "Dynamike": {
+    "playstyle": "Artillery",
+    "difficulty": "Hard",
+    "best_modes": ["Heist", "Bounty", "Knockout"]
+  },
+  "El Primo": {
+    "playstyle": "Tank",
+    "difficulty": "Easy",
+    "best_modes": ["Showdown", "Brawl Ball", "Heist"]
+  },
+  "Pam": {
+    "playstyle": "Support",
+    "difficulty": "Medium",
+    "best_modes": ["Gem Grab", "Heist", "Hot Zone"]
+  },
+  "Piper": {
+    "playstyle": "Marksman",
+    "difficulty": "Hard",
+    "best_modes": ["Bounty", "Heist", "Knockout"]
+  },
+  "Frank": {
+    "playstyle": "Tank",
+    "difficulty": "Hard",
+    "best_modes": ["Gem Grab", "Heist", "Hot Zone"]
+  },
+  "Leon": {
+    "playstyle": "Assassin",
+    "difficulty": "Hard",
+    "best_modes": ["Showdown", "Bounty", "Heist"]
+  },
+  "Sandy": {
+    "playstyle": "Support",
+    "difficulty": "Hard",
+    "best_modes": ["Gem Grab", "Hot Zone", "Bounty"]
+  },
+  "Max": {
+    "playstyle": "Speedster",
+    "difficulty": "Medium",
+    "best_modes": ["Gem Grab", "Bounty", "Heist"]
+  },
+  "Stu": {
+    "playstyle": "Speedster",
+    "difficulty": "Medium",
+    "best_modes": ["Bounty", "Heist", "Knockout"]
+  },
+  "Belle": {
+    "playstyle": "Marksman",
+    "difficulty": "Hard",
+    "best_modes": ["Bounty", "Heist", "Knockout"]
+  },
+  "Buzz": {
+    "playstyle": "Tank",
+    "difficulty": "Medium",
+    "best_modes": ["Brawl Ball", "Knockout", "Heist"]
+  },
+  "Grom": {
+    "playstyle": "Artillery",
+    "difficulty": "Hard",
+    "best_modes": ["Heist", "Bounty", "Knockout"]
+  },
+  "Squeak": {
+    "playstyle": "Marksman",
+    "difficulty": "Medium",
+    "best_modes": ["Bounty", "Heist", "Knockout"]
+  },
+  "Gus": {
+    "playstyle": "Support",
+    "difficulty": "Medium",
+    "best_modes": ["Gem Grab", "Hot Zone", "Bounty"]
+  },
+  "Bonnie": {
+    "playstyle": "Marksman",
+    "difficulty": "Medium",
+    "best_modes": ["Bounty", "Heist", "Knockout"]
+  },
+  "Mandy": {
+    "playstyle": "Marksman",
+    "difficulty": "Hard",
+    "best_modes": ["Bounty", "Heist", "Knockout"]
+  },
+  "Janet": {
+    "playstyle": "Marksman",
+    "difficulty": "Medium",
+    "best_modes": ["Bounty", "Heist", "Knockout"]
+  },
+  "Eve": {
+    "playstyle": "Artillery",
+    "difficulty": "Hard",
+    "best_modes": ["Heist", "Bounty", "Knockout"]
+  },
+  "Fang": {
+    "playstyle": "Assassin",
+    "difficulty": "Hard",
+    "best_modes": ["Showdown", "Bounty", "Heist"]
+  },
+  "Lola": {
+    "playstyle": "Marksman",
+    "difficulty": "Medium",
+    "best_modes": ["Bounty", "Heist", "Knockout"]
+  },
+  "Meg": {
+    "playstyle": "Tank",
+    "difficulty": "Hard",
+    "best_modes": ["Gem Grab", "Brawl Ball", "Heist"]
+  },
+  "Ash": {
+    "playstyle": "Tank",
+    "difficulty": "Medium",
+    "best_modes": ["Gem Grab", "Brawl Ball", "Heist"]
+  },
+  "Griff": {
+    "playstyle": "Marksman",
+    "difficulty": "Medium",
+    "best_modes": ["Bounty", "Heist", "Knockout"]
+  },
+  "Buzz Lightyear": {
+    "playstyle": "Marksman",
+    "difficulty": "Hard",
+    "best_modes": ["Bounty", "Heist", "Knockout"]
+  },
+  "Maisie": {
+    "playstyle": "Marksman",
+    "difficulty": "Medium",
+    "best_modes": ["Bounty", "Heist", "Knockout"]
+  }
+}

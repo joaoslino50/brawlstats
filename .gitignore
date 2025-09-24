@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Bytecode/cache
+.cache/
+.pytest_cache/
+
+# Packaging
+build/
+dist/
+*.egg-info/
+
+# Editors/OS
+.DS_Store
+.vscode/
+
+# Flask/instance
+instance/
+.webassets-cache
+
+# Node (if any)
+node_modules/
+
